@@ -1,0 +1,10 @@
+export const GAME_NAME = "Mango Connect";
+export const TAGLINE = "Outthink the next seat over under the veranda lanterns.";
+export const PLACE = "Hostel veranda · Counter game";
+export const HOW = ["Choose a column with a tap, or use Tab and Enter, or keys 1–7.","Make four of your gold counters in a row across, down, or on a diagonal.","Play a set of three boards. Pick Easy, Medium or Hard; Hard reads at least eight moves ahead."];
+export const SUBJECT = "Veranda rival";
+export const SUBJECT_LABEL = "Opponent";
+export const GAME_ID: string = "four-in-a-row";
+export const LEVELS = true;
+export const PAUSE_TITLE = "Paused";
+export const POWER_UPS = [];
